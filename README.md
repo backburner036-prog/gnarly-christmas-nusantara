@@ -1,5 +1,8 @@
 # Gnarly Christmas x Nusantara
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 Original 12-second animation for the Gnars Gnarly Christmas Special.
 
 A Noggles-wearing Santa skateboards a batik kawung halfpipe and backflips over a
