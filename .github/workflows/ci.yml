@@ -12,3 +12,5 @@ jobs:
           test -s index.html
           test -s gnarly-christmas-nusantara.mp4
           test -s poster.png
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
