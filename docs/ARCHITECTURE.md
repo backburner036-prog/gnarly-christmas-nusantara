@@ -4,7 +4,7 @@
 
 ## Layout
 
-Top-level entries: `.github`, `AGENTS.md`, `CHANGELOG.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `FAQ.md`, `README.md`, `SECURITY.md`, `gnarly-christmas-nusantara.mp4`, `index.html`, `poster.png`.
+Top-level entries: `.github`, `AGENTS.md`, `CHANGELOG.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `FAQ.md`, `README.md`, `SECURITY.md`, `gnarly-christmas-nusantara.mp4`, `index.html`, `poster.png`, `tests`.
 
 Key files:
 
@@ -16,6 +16,7 @@ Key files:
 - `README.md`
 - `SECURITY.md`
 - `index.html`
+- `tests/smoke.py`
 
 ## Notes for contributors
 
