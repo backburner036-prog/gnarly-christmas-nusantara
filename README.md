@@ -14,3 +14,5 @@ gong, jingle bells) composed for this piece.
 - Bounty: https://www.gnars.com/community/bounties/sopa/9
 - Video: `gnarly-christmas-nusantara.mp4` (1280x720, 12s, sound on)
 - Poster: `poster.png`
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
